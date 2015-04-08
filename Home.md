@@ -1,1 +1,1 @@
-Welcome to the droid wiki!
+# DROID: Digital Repository of Open Interesting Data
