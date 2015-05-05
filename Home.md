@@ -29,7 +29,7 @@ Some rough information about the project. For a more thorough introduction, chec
 * Registrar FAS (demographics)
 * Endowment
 * Course planner
-* **Library cloud/Hollis (Presto)**
+* [LibraryCloud](http://library.harvard.edu/librarycloud)
 * **Harvard art museums**
 * LabStat
 * Harvard 990 (nonprofit arms)
